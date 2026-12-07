@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RAVEN9 · HELMET #9</title>
+<!-- 3D 뷰어: 구글 model-viewer -->
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4/dist/model-viewer.min.js"></script>
+<style>
+  /* 배경은 투명하게 두어 러브로그 위젯 배경이 그대로 보이게 함 */
+  html,body{margin:0;height:100%;background:transparent}
+  model-viewer{
+    width:100%;height:100%;background:transparent;
+    --poster-color:transparent;
+    --progress-bar-color:#94afd1;
+    --progress-bar-height:3px;
+  }
+</style>
+</head>
+<body>
+<!--
+  camera-controls        : 드래그로 돌려 보기
+  disable-zoom           : 휠로 확대 안 됨 (홈 스크롤 방해 방지)
+  auto-rotate            : 가만히 두면 천천히 돎
+  rotation-per-second    : 도는 속도
+  camera-orbit           : 처음 보이는 각도 (가로각 세로각 거리)
+  interaction-prompt     : "돌려 보세요" 손 모양 안내 끔
+-->
+<model-viewer
+  src="helmet.glb"
+  alt="#9 헬멧"
+  camera-controls
+  disable-zoom
+  disable-pan
+  auto-rotate
+  auto-rotate-delay="1500"
+  rotation-per-second="18deg"
+  camera-orbit="-35deg 80deg auto"
+  interaction-prompt="none"
+  environment-image="neutral"
+  exposure="1.05"
+  shadow-intensity="0"
+  touch-action="pan-y">
+</model-viewer>
+</body>
+</html>
